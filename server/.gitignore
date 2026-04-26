@@ -1,0 +1,6 @@
+node_modules/
+uploads/
+models.db
+*.db-shm
+*.db-wal
+.env
